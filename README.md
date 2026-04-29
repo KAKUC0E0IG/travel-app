@@ -9,4 +9,8 @@
 - 部署：Cloudflare Pages + Railway
 
 ## 開發環境設定
+<<<<<<< HEAD
 （待補充）
+=======
+（待補充）
+>>>>>>> 1a4cb65 (init: project structure setup)
