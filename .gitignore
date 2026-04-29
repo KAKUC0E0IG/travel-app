@@ -1,10 +1,10 @@
-frontend/node_modules/
-frontend/.env
-frontend/dist/
+node_modules/
+.env
+dist/
 
 
-backend/target/
-backend/.mvn/
+target/
+.mvn/
 
 
 .idea/
